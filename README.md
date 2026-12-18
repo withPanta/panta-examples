@@ -16,6 +16,10 @@ The Python HTTP helper requires curl. It reports HTTP failures, including 429, w
 
 `workload_snapshot.py` reads a dated aggregate dataset. Its output is not a live market count. The accompanying `workload_snapshot.ipynb` uses the same public aggregate and creates a chart with Python's standard library SVG output; no notebook packages are needed beyond a notebook runner.
 
+## Explore November 2026 job adverts
+
+The [November notebook](notebooks/explore-november-2026.ipynb) compares canton counts with and without job-board-only adverts, checks the biggest discovery spike and looks at explicit language requirements. Run all cells with Python 3.11+, PyArrow and Matplotlib. The notebook downloads a pinned edition from Hugging Face and displays aggregate results. See the [Panta dataset page](https://withpanta.com/data/swiss-jobs/monthly/2026-11/).
+
 ## Connect through MCP
 
 Use this hosted Streamable HTTP URL in a compatible MCP client:
