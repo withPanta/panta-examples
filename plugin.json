@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "panta",
+  "version": "0.1.0",
+  "displayName": "Panta",
+  "description": "Search Swiss jobs and employers, verify source evidence, and organize applications with Panta.",
+  "homepage": "https://withpanta.com/data/swiss-jobs/",
+  "repository": "https://github.com/withPanta/panta-examples",
+  "privacyPolicyUrl": "https://withpanta.com/privacy/",
+  "termsOfServiceUrl": "https://withpanta.com/terms/",
+  "license": "MIT"
+}

@@ -34,6 +34,15 @@ Try this prompt:
 
 > Find up to five physical Swiss workplace listings mentioning Python. Keep the employer, source URL, source freshness and observation time with each result. Read the source evidence before recommending a role. Mark unstated requirements unknown and distinguish indexed leads from vacancies independently verified open. Do not apply or change my workspace.
 
+## Install the Agent Plugin
+
+Install this repository root in an [Agent Plugins-compatible client](https://agent-plugins.org/specification).
+The package includes the [Panta MCP connection](mcp.json) and the
+[Swiss job-search skill](skills/panta-job-search/SKILL.md). When updating the skill,
+compare it with the [current published version](https://withpanta.com/.well-known/agent-skills/panta-job-search/SKILL.md).
+
+See [AGENTS.md](AGENTS.md) for instructions on working with these examples.
+
 ## Interpret results carefully
 
 - `physical_ch`, `remote_ch_eligible` and `multi_country_ch` represent different location evidence.
