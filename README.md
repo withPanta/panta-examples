@@ -20,6 +20,16 @@ The Python HTTP helper requires curl. It reports HTTP failures, including 429, w
 
 The [November notebook](notebooks/explore-november-2026.ipynb) compares canton counts with and without job-board-only adverts, checks the biggest discovery spike and looks at explicit language requirements. Run all cells with Python 3.11+, PyArrow and Matplotlib. The notebook downloads a pinned edition from Hugging Face and displays aggregate results. See the [Panta dataset page](https://withpanta.com/data/swiss-jobs/monthly/2026-11/).
 
+## Install the job-search skill
+
+Install Panta's skill to search for Swiss jobs and employers, verify source evidence and shortlist roles against your confirmed criteria. Public search works without an account or API key.
+
+```sh
+npx skills add withPanta/panta-examples --skill panta-job-search
+```
+
+[Read the skill before installing](skills/panta-job-search/SKILL.md). Personal workspace tools require a separate MCP connection and your consent.
+
 ## Connect through MCP
 
 Use this hosted Streamable HTTP URL in a compatible MCP client:
